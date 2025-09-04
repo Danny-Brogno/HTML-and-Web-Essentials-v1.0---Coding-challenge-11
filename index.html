@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description:" content="XXX">
+    <meta name="keywords:" content="XXX">
+    <meta name="author:" content="Danny Brogno">
+    <!-- FAVICON -->
+    <link rel="icon" href="img/swords-favicon.png" type="image/favicon">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- GOOGLE FONTS - SPINNAKER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Spinnaker&display=swap" rel="stylesheet">
+    <!-- BOOTSTRAP -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <!-- JQUERY -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+    <title>CODING CHALLENGE 11</title>
+  </head>
+  <body>
+    
+    <!-- HEADER START -->
+    <header>
+      <nav>
+        <section class="logo-container">
+          <a href="index.html">
+            <img src="img/sword-logo.jpg" alt="logo-here">
+          </a>
+        </section>
+        <section class="searchBar-chart">
+          <ol>
+            
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+            </li>
+            
+            <li>
+              <input class="reusable-input" type="text" placeholder="Search..">
+            </li>
+            
+          </ol>
+        </section>
+        <ul>
+          <li class="gone">
+            <a href="index.html">Home</a>
+          </li>
+          <li class="gone">
+            <a href="about-us.html">About us</a>
+          </li>
+          <li class="gone">
+            <a href="shop.html">Shop</a>
+          </li>
+          <li class="gone">
+            <a href="help.html">Help</a>
+          </li>
+          
+          <li id="invisible-burger">
+  
+            <section class="drop-links">
+  
+              <a href="#">
+                <i class="fas fa-bars"></i>
+              </a>
+  
+              <ul class="dropdown hide">
+  
+                <li>
+                  <a href="home.html">
+                    Home
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="about.html">
+                    About us
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="shop.html">
+                    Shop
+                  </a>
+                </li>
+  
+                <li>
+                  <a href="help.html">
+                    Help
+                  </a>
+                </li>
+  
+              </ul>
+            </section>
+  
+          </li>
+        </ul>
+        <div class="cart">
+          <a href="#">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </a>
+          <h3>YOUR CART</h3>
+        </div>
+      </nav>
+      
+    </header>
+    <!-- HEADER END -->
+    
+    <main>
+      
+      <!-- JUMBOTRON START -->
+      <div class="container-fluid jumbotron">
+        
+        <div class="row my-row-90 text-center">
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <h1>
+              WINGED SWORD
+            </h1>
+          </div>
+        </div>
+        
+        <div class="row my-row-90 margin-top-5-em">
+          <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+            <img src="img/sword-1.jpg" alt="image-of-sword1">
+          </div>
+          <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+            <img src="img/sword-2.jpg" alt="image-of-sword2">
+          </div>
+          <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+            <img src="img/sword-3.jpg" alt="image-of-sword3">
+          </div>
+        </div>
+        
+        <div class="row my-row-90 text-center margin-top-5-em">
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <button class="btn-primary" type="button" name="button" href="shop.html">
+              SHOP NOW
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- JUMBOTRON END -->
+      
+      <!-- UNDER JUMBO START -->
+      <div class="container-fluid margin-top-5-em margin-bottom-5-em text-center">
+        <div class="row my-row-90">
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <h2>FEATURED PRODUCTS</h2>
+          </div>
+        </div>
+      </div>
+      <div class="container-fluid under-jumbo margin-top-10-em">
+        <div class="row my-row-90">
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <div class="under-jumbo">
+              
+              <div class="inside">
+                
+                <!-- CHEVRON LEFT -->
+                <section class="flex height-100">
+                  <i class="fa-solid fa-chevron-left"></i>
+                </section>
+                
+                <section class="flex height-100">
+                  <!---__________ PICTURES__________ -->
+                  <div class="photos">
+                    <img class="picture start active" src="img/sword-4.jpg" alt="image-of-sword4">
+                    <img class="picture" src="img/sword-5.jpg" alt="image-of-sword5">
+                    <img class="picture" src="img/sword-6.jpg" alt="image-of-sword6">
+                    <img class="picture" src="img/sword-7.jpg" alt="image-of-sword7">
+                    <img class="picture" src="img/sword-8.jpg" alt="image-of-sword8">
+                    <img class="picture" src="img/sword-9.jpg" alt="image-of-sword9">
+                    <img class="picture" src="img/sword-10.jpg" alt="image-of-sword10">
+                    <img class="picture" src="img/sword-11.jpg" alt="image-of-sword11">
+                    <img class="picture" src="img/sword-12.jpg" alt="image-of-sword12">
+                    <img class="picture end" src="img/sword-13.jpg" alt="image-of-sword13">
+                  </div>
+                </section>
+                
+                <!-- CHEVRON RIGHT -->
+                <section class="flex height-100">
+                  <i class="fa-solid fa-chevron-right"></i>
+                </section>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- UNDER JUMBO END -->
+      
+      <!-- NEWSLETTER SECTION START -->
+      <section class="container-fluid newsletter margin-top-5-em">
+        <div class="row my-row-90">
+          
+          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 my-column">
+            <div class="row">
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 margin-bottom-2-em">
+                <h3>
+                  NEWS LETTER
+                </h3>
+              </div>
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+                <p>
+                  A short description that invites users to sign up
+                  for weekly news on what the latest products
+                  and services.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 my-column">
+            <div class="row">
+              <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 my-column special">
+                <input class="reusable-input" type="text" placeholder="Email address..">
+                <button class="btn-primary" type="button" name="button" href="shop.html">
+                  SUBSCRIBE
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- NEWSLETTER SECTION END -->
+      
+      <!-- FIGURE SECTION START -->
+      <figure class="container-fluid figure-section margin-top-5-em">
+        <div class="row my-row-90">
+          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+            <img src="img/sword-14.jpg" alt="image-of-sword-14">
+          </div>
+          <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
+            <div class="row">
+              <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 text-center container-right">
+                <a href="#">
+                  <img src="img/sword-15.jpg" alt="image-of-sword-15">
+                  <h4>SWORD 1</h4>
+                  <h4>PRICE &pound; 100</h4>
+                </a>
+              </div>
+              <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 text-center container-right">
+                <a href="#">
+                  <img src="img/sword-16.jpg" alt="image-of-sword-16">
+                  <h4>SWORD 2</h4>
+                  <h4>PRICE &pound; 200</h4>
+                </a>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 text-center container-right">
+                <a href="#">
+                  <img src="img/sword-17.jpg" alt="image-of-sword-17">
+                  <h4>SWORD 3</h4>
+                  <h4>PRICE &pound; 300</h4>
+                </a>
+              </div>
+              <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6 text-center container-right">
+                <a href="#">
+                  <img src="img/sword-18.jpg" alt="image-of-sword-18">
+                  <h4>SWORD 4</h4>
+                  <h4>PRICE &pound; 400</h4>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <!-- FIGURE SECTION END -->
+      
+      <!-- ARTICLE SECTION START-->
+      <article class="container-fluid margin-top-5-em padding-bottom-5-em text-center">
+        <div class="row my-row-90">
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12 margin-bottom-2-em">
+            <h2>
+              ABOUT WINGED SWORD
+            </h2>
+          </div>
+          <div class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+            <p>
+              HERE IS WHERE YOU CAN TRY AND CAPTIVATE THE USERS BY PROVIDING THEM WITH SOME
+              BACKGROUND TO YOUR SHOP EXISTANCE. YOUR MISSION AS AN ONLINE SHOP AND YOUR VISION 
+              FOR THE FUTURE OF YOUR SHOP, PRODUCTS AND SERVICES
+              
+            </p>
+          </div>
+        </div>
+      </article>
+      <!-- ARTICLE SECTION END-->
+      
+      <!-- FOOTER START -->
+      <footer>
+        <div class="container-fluid height-100">
+          <div class="row my-row-90 margin-top-5-em padding-bottom-5-em height-100">
+            <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4 foot1">
+              <a href="index.html">
+                <img src="img/sword-logo.jpg" alt="logo-here">
+              </a>
+              <p>
+                3<sup>rd</sup> PLANET FROM THE SUN
+              </p>
+              <p>
+                ORION ARM, MILKY WAY
+              </p>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 height-100">
+              <h2>
+                MAIN MENU
+              </h2>
+              
+              <ul class="foot2 margin-top-2-em">
+                <li>
+                  <a href="#">
+                    HOME
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    ABOUT US
+                  </a>
+                </li>
+                
+                <li>
+                  <a href="#">
+                    SHOP
+                  </a>
+                </li>
+                
+                <li>
+                  <a href="#">
+                    HELP
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 height-100">
+              <h2>
+                COMPANY
+              </h2>
+              
+              <ul class="foot2 margin-top-2-em">
+                <li>
+                  <a href="#">
+                    THE COMPANY
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    CAREERS
+                  </a>
+                </li>
+                
+                <li>
+                  <a href="#">
+                    PRESS
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 height-100">
+              <h2>
+                DISCOVER
+              </h2>
+              
+              <ul class="foot2 margin-top-2-em">
+                <li>
+                  <a href="#">
+                    THE TEAM
+                  </a>
+                </li>
+                <li>
+                  <a href="#">
+                    OUR HISTORY
+                  </a>
+                </li>
+                
+                <li>
+                  <a href="#">
+                    BRAND MOTTO
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+            <div class="col-xs-12 col-sm-12 col-md-2 col-lg-2 height-100">
+              <h2>
+                FIND US ON
+              </h2>
+              
+              <ul class="foot2 margin-top-2-em">
+                <li>
+                  <a class="flex" href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                    <p>FACEBOOK</p>
+                  </a>
+                </li>
+                <li>
+                  <a class="flex" href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                    <p>TWITTER</p>
+                  </a>
+                </li>
+                
+                <li>
+                  <a class="flex" href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                    <p>INSTAGRAM</p>
+                  </a>
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="under-footer">
+          <h4>
+            COPYRIGHT 2001. ALL RIGHTS RESERVED "WINGED SWORD"
+          </h4>
+        </div>
+      </footer>
+      <!-- FOOTER END -->
+      
+      <!-- <div class="col-sm-5 col-sm-offset-2"> -->
+    </main>
+  </body>
+
+</html>
+
+
+
